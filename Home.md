@@ -1,2 +1,2 @@
-![](https://www.clipartmax.com/max/m2i8N4i8d3N4N4N4/)
+![](http://www.stickpng.com/img/games/monopoly/monopoly-banker)
 Welcome to the NaughtyLobby wiki!
